@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 当事者告白・リアル体験型｜大人の恋愛 全8記事</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap');
+
+  :root {
+    --bg: #0d0d0f;
+    --surface: #141418;
+    --surface2: #1c1c22;
+    --border: #2a2a32;
+    --accent: #e07a5f;
+    --accent2: #f2cc8f;
+    --text: #e8e4dc;
+    --text-muted: #8a8580;
+    --text-dim: #5a5650;
+    --red: #c0392b;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 300;
+    line-height: 1.9;
+    font-size: 15px;
+  }
+
+  .site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .site-header .logo {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+  }
+  .site-header .category-badge {
+    background: linear-gradient(135deg, #2a1010, #3a1a0a);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-size: 11px;
+    padding: 4px 12px;
+    border-radius: 2px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero {
+    background: linear-gradient(160deg, #0d0d0f 0%, #1a0f0a 50%, #0d0d0f 100%);
+    padding: 80px 40px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '🔥';
+    position: absolute;
+    font-size: 200px;
+    opacity: 0.04;
+    right: -20px;
+    top: -20px;
+    filter: blur(2px);
+  }
+  .hero .series-label {
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .hero .series-label::before {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 1px;
+    background: var(--accent);
+  }
+  .hero h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(22px, 4vw, 34px);
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text);
+    margin-bottom: 20px;
+  }
+  .hero .subtitle {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 600px;
+  }
+  .hero .count {
+    margin-top: 32px;
+    display: flex;
+    gap: 32px;
+  }
+  .hero .count-item .num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    color: var(--accent);
+  }
+  .hero .count-item .label {
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.1em;
+  }
+
+  .toc-section {
+    max-width: 900px;
+    margin: 0 auto 0;
+    padding: 0 40px 60px;
+  }
+  .toc-title {
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .toc-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 12px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .toc-item:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
+  }
+  .toc-item .num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: var(--accent);
+    opacity: 0.6;
+    min-width: 28px;
+    line-height: 1;
+    margin-top: 2px;
+  }
+  .toc-item .title {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+
+  .section-divider {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px;
+    border-top: 1px solid var(--border);
+    margin-bottom: 80px;
+  }
+
+  .article {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px 100px;
+    scroll-margin-top: 80px;
+  }
+
+  .article-header {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+  .article-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 80px;
+    color: var(--accent);
+    opacity: 0.15;
+    line-height: 1;
+    margin-bottom: -16px;
+  }
+  .article-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  .article-meta {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  .article-tag {
+    font-size: 10px;
+    background: linear-gradient(135deg, #2a1010, #3a1a0a);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 3px 10px;
+    border-radius: 2px;
+    letter-spacing: 0.1em;
+  }
+  .article-chars {
+    font-size: 11px;
+    color: var(--text-dim);
+  }
+
+  /* 告白スタイルの引用ブロック */
+  .article-lead {
+    background: var(--surface);
+    border-left: 3px solid var(--accent);
+    padding: 28px 32px;
+    margin: 32px 0;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 2;
+    color: var(--text);
+    position: relative;
+  }
+  .article-lead::before {
+    content: '"';
+    font-family: 'DM Serif Display', serif;
+    font-size: 80px;
+    color: var(--accent);
+    opacity: 0.2;
+    position: absolute;
+    top: -10px;
+    left: 12px;
+    line-height: 1;
+  }
+
+  /* 手記風のナレーションブロック */
+  .memo-block {
+    background: linear-gradient(135deg, #16120e, #1e1810);
+    border: 1px solid #3a2f20;
+    border-radius: 2px;
+    padding: 28px 32px;
+    margin: 32px 0;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 14px;
+    line-height: 2.2;
+    color: #c8b89a;
+  }
+  .memo-block .memo-label {
+    font-size: 10px;
+    color: var(--accent2);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  /* 時系列ブロック */
+  .timeline {
+    margin: 32px 0;
+    padding: 0;
+    list-style: none;
+    position: relative;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--accent), transparent);
+  }
+  .timeline li {
+    padding: 0 0 28px 48px;
+    position: relative;
+  }
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 8px;
+    width: 13px;
+    height: 13px;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    background: var(--bg);
+  }
+  .timeline li .time-label {
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .timeline li p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .article-body p {
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    line-height: 2;
+  }
+  .article-body h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text);
+    margin: 48px 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .article-body h2::before {
+    content: '';
+    display: block;
+    width: 4px;
+    height: 20px;
+    background: var(--accent);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .article-body h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--accent2);
+    margin: 32px 0 12px;
+  }
+
+  .highlight-box {
+    background: linear-gradient(135deg, #1a1208, #22180a);
+    border: 1px solid #4a3820;
+    border-radius: 4px;
+    padding: 24px 28px;
+    margin: 28px 0;
+  }
+  .highlight-box .box-label {
+    font-size: 10px;
+    color: var(--accent2);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .highlight-box p {
+    color: var(--text) !important;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .callout {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+  .callout p {
+    color: var(--text) !important;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 15px;
+  }
+
+  .styled-list {
+    margin: 20px 0 28px;
+    padding: 0;
+    list-style: none;
+  }
+  .styled-list li {
+    padding: 10px 0 10px 20px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    line-height: 1.8;
+  }
+  .styled-list li:first-child { border-top: 1px solid var(--border); }
+  .styled-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 12px;
+    top: 11px;
+  }
+
+  .article-conclusion {
+    background: linear-gradient(135deg, #140e08, #1c1410);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 32px;
+    margin-top: 48px;
+  }
+  .article-conclusion .label {
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .article-conclusion p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 15px;
+    line-height: 2;
+    color: var(--text);
+  }
+
+  .article-sep {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 80px;
+  }
+  .article-sep::before, .article-sep::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border));
+  }
+  .article-sep::after {
+    background: linear-gradient(to left, transparent, var(--border));
+  }
+  .article-sep span { font-size: 18px; opacity: 0.3; }
+
+  .footer-cta {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 60px 40px;
+    text-align: center;
+  }
+  .footer-cta .cta-label {
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .footer-cta h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  .footer-cta p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+  .cta-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--accent), #c0503a);
+    color: #fff;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    padding: 14px 40px;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: opacity 0.2s;
+  }
+  .cta-btn:hover { opacity: 0.85; }
+
+  @media (max-width: 640px) {
+    .site-header { padding: 16px 20px; }
+    .hero, .toc-section, .article, .article-sep, .footer-cta { padding-left: 20px; padding-right: 20px; }
+    .toc-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Adult Romance — Real Voices</div>
+  <div class="category-badge">🔥 当事者告白・リアル体験型</div>
+</header>
+
+<section class="hero">
+  <div class="series-label">Series 02 of 06</div>
+  <h1>「これが私の、本当の話です」<br>40代・50代の恋愛リアル告白 8篇</h1>
+  <p class="subtitle">
+    美化しない。言い訳しない。ただ、あの時感じたことを正直に書く。<br>
+    誰かの「私だけじゃなかった」になることを願って。
+  </p>
+  <div class="count">
+    <div class="count-item"><div class="num">8</div><div class="label">Stories</div></div>
+    <div class="count-item"><div class="num">実話</div><div class="label">Based</div></div>
+    <div class="count-item"><div class="num">告白</div><div class="label">Style</div></div>
+  </div>
+</section>
+
+<section class="toc-section">
+  <div class="toc-title">Contents — 目次</div>
+  <div class="toc-grid">
+    <a href="#article1" class="toc-item"><span class="num">01</span><span class="title">15歳年下の彼と同棲して気づいた「年の差の現実」</span></a>
+    <a href="#article2" class="toc-item"><span class="num">02</span><span class="title">婚活パーティー37回参加した私が最終的に選んだ出会い方</span></a>
+    <a href="#article3" class="toc-item"><span class="num">03</span><span class="title">48歳・元美魔女志望が「追うのをやめた」日に起きたこと</span></a>
+    <a href="#article4" class="toc-item"><span class="num">04</span><span class="title">再婚3年で別れた私が「次こそ」に向けてやり直していること</span></a>
+    <a href="#article5" class="toc-item"><span class="num">05</span><span class="title">イケオジを名乗って3年｜「中身が伴っていなかった」と気づいた夜</span></a>
+    <a href="#article6" class="toc-item"><span class="num">06</span><span class="title">53歳・初めての遠距離恋愛｜大人だから乗り越えられたこと、辛かったこと</span></a>
+    <a href="#article7" class="toc-item"><span class="num">07</span><span class="title">「子どもに反対された恋愛」を選んだ46歳の私が、今思うこと</span></a>
+    <a href="#article8" class="toc-item"><span class="num">08</span><span class="title">元夫が再婚した日に気づいたこと｜嫉妬じゃなかった、あれは自分への問いだった</span></a>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 01 -->
+<!-- ============================================================ -->
+<article class="article" id="article1">
+  <div class="article-header">
+    <div class="article-number">01</div>
+    <h1 class="article-title">15歳年下の彼と同棲して気づいた「年の差の現実」<br><small style="font-size:0.65em; color:var(--text-muted);">ロマンと生活の間にあるもの</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">年の差恋愛</span>
+      <span class="article-chars">約5,000字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    付き合い始めた頃、私は44歳で、彼は29歳だった。「年の差なんて関係ない」と本気で思っていた。思っていた、のだ。同棲を始めて3ヶ月後、私はその言葉がどれだけ甘かったかを知った。
+  </div>
+
+  <div class="article-body">
+    <h2>出会いは「奇跡的」だった</h2>
+    <p>友人の誕生日パーティーで隣に座ったのが、彼との最初だった。話してみると、驚くほど話が合った。映画の趣味、食への関心、旅への姿勢。年齢を聞いたのは1時間後で、正直「えっ」とはなった。でも次の瞬間には、それが問題だと思えなくなっていた。</p>
+    <p>彼は若いが落ち着いていた。私は年上だが自由を愛していた。「私たちって、年齢より精神年齢で繋がってる気がする」——そういう台詞を、付き合いはじめの頃に何度言ったかわからない。</p>
+    <p>彼の提案で同棲が始まったのは、付き合って8ヶ月後だった。彼の仕事が私の家から通いやすい場所に変わったことがきっかけだった。私は迷いながらも、嬉しかった。本当に、嬉しかった。</p>
+
+    <h2>「生活」が始まった途端、見えてきたもの</h2>
+    <p>最初の違和感は、金銭感覚だった。</p>
+    <p>彼は倹約家だった。外食より自炊。旅行より家での時間。週末は近所の公園で過ごすのが彼の「理想の休日」だった。それ自体は悪くない。むしろ健全だと思う。でも私は、週末に少し特別な時間が欲しかった。ちょっといいレストランで食事をしたい。たまには旅行もしたい。</p>
+    <p>「年上の私が払えばいいじゃないか」と思ったこともある。実際、そうすることも多かった。でも、それが続くうちに、少しずつ「なんで私だけ」という気持ちが育っていった。これは彼が悪いのではない。単純に、人生のフェーズが違うから、「使えるお金の感覚」が違うのだ。</p>
+
+    <h2>「将来」という言葉の重さが、違った</h2>
+    <p>私にとっての「将来」は、5年以内の話だった。老後の設計、体のこと、親の介護。40代の「将来」は、もうそういう現実的な領域に入っている。</p>
+    <p>彼にとっての「将来」は、まだ漠然としていた。「いつかは」「そのうち」「なんとかなる」。29歳の彼にとってそれは正直な感覚だし、責めることではない。でも、生活を共にするパートナーとして、「将来への解像度」がここまで違うとは思っていなかった。</p>
+    <p>「結婚は考えてる？」と聞いたとき、彼は少し間を置いてから言った。「うん、したいとは思ってるよ。でもまだ焦ってない」。その「焦ってない」という言葉が、なぜかひどく遠く聞こえた。</p>
+
+    <div class="memo-block">
+      <span class="memo-label">心の記録</span>
+      「年の差は、恋愛には関係ない。でも、生活には関係する」——同棲して半年が経った頃、日記にこう書いた。これが私の出した結論だった。
+    </div>
+
+    <h2>それでも、彼と過ごした時間は本物だった</h2>
+    <p>私たちは、結局2年で別れた。どちらが悪いとかではなく、「タイミングが合わなかった」という言葉がいちばん近い。彼は傷つけようとしていなかったし、私も彼を変えようとしていなかった。ただ、「今の自分が必要とするもの」が、少しずつ違っていた。</p>
+    <p>別れた今も、後悔はしていない。あの2年間で、私は「生活を共にすることの意味」を初めてちゃんと考えた。恋愛と生活は、連続しているようで、実は別のフィールドだということを学んだ。</p>
+    <p>年の差恋愛を「やめればよかった」とは思わない。でも「年の差は関係ない」という言葉は、もう使わない。関係ないのではなく、「関係することとしないことがある」が、正確だと今は思う。</p>
+
+    <h2>年の差恋愛で「関係すること」と「しないこと」</h2>
+    <ul class="styled-list">
+      <li><strong style="color:var(--text)">関係しないこと</strong>——話が合うかどうか、価値観が近いかどうか、一緒にいて楽しいかどうか。これらは年齢とは無関係に決まる。</li>
+      <li><strong style="color:var(--text)">関係すること</strong>——お金の使い方の「余裕感」、将来への「焦りとゆとりのバランス」、体力と時間の使い方、人生の「今どのフェーズにいるか」という感覚。</li>
+    </ul>
+    <p>この「関係すること」の部分を、付き合う前にきちんと話せていれば、もう少し違ったかもしれない。でも逆に言えば、付き合ってからでないと話せなかったことも、きっとあった。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>年の差恋愛は、ロマンを持って始まり、生活の中で現実と出会う。そのギャップに驚くことを、「失敗」と呼ばなくていい。ただ、「知らなかった」を「知った」に変える体験として受け取れたとき、あの恋愛は宝物になる。私にとって彼との時間は、今もそういうものだ。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 02 -->
+<!-- ============================================================ -->
+<article class="article" id="article2">
+  <div class="article-header">
+    <div class="article-number">02</div>
+    <h1 class="article-title">婚活パーティー37回参加した私が最終的に選んだ出会い方<br><small style="font-size:0.65em; color:var(--text-muted);">データと感情の記録</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">婚活リアル</span>
+      <span class="article-chars">約5,000字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    37回という数字を言うと、たいてい相手は少し引く。でも私にとって、あれは「失敗の積み重ね」ではなく「データ収集の旅」だった。少なくとも、今はそう思っている。途中は、全然そう思えなかったけれど。
+  </div>
+
+  <div class="article-body">
+    <h2>婚活を始めたのは、42歳の春だった</h2>
+    <p>離婚して3年が経ち、「このままでいいのか」という問いが頭から離れなくなった頃のことだ。友人に勧められて、初めて婚活パーティーに参加した。会場に入った瞬間、「ここにいていいのか自分」という感覚があった。周りは明らかに若かった。スーツを着た男性たちが、品定めするような目で会場を見渡している。私も、されている側だった。</p>
+    <p>その日は3人と名刺交換した。連絡が来たのは1人だけで、2回会って「なんか違う」になった。</p>
+    <p>でも懲りなかった。懲りないのが、私の長所であり短所だ。</p>
+
+    <div class="timeline">
+      <li>
+        <span class="time-label">1〜10回目</span>
+        <p>「やり方が悪いのかも」と思い、服装を変え、自己紹介を練り直した。会話術の本も3冊読んだ。でも結果は変わらず。「連絡先交換→数回のやりとり→フェードアウト」のループ。</p>
+      </li>
+      <li>
+        <span class="time-label">11〜20回目</span>
+        <p>「場所を変えよう」と思い、高額な結婚相談所にも登録した。担当者に「プロフィール写真が惜しい」と言われ、プロに撮ってもらった。確かに「いいね」は増えた。でも、会って「この人と話したい」と思える人は、なかなかいなかった。</p>
+      </li>
+      <li>
+        <span class="time-label">21〜30回目</span>
+        <p>「私が求めすぎているのかも」という焦りが出てきた。条件を下げた。年収、身長、職業。でも条件を下げても「好き」という感覚は起きなかった。条件の問題じゃなかったのだと、この頃にようやく気づき始めた。</p>
+      </li>
+      <li>
+        <span class="time-label">31〜37回目</span>
+        <p>完全に目的が変わっていた。「出会いを見つけるため」ではなく「自分が何を求めているかを確認するため」に行くようになった。相手を値踏みするより、自分がどんな人の前で心が動くかを観察し始めた。</p>
+      </li>
+    </div>
+
+    <h2>37回目の後、私がやめたもの</h2>
+    <p>37回目のパーティーの帰り道、電車の中で私はスマホのメモに書いた。「もうこれでいい」と。やめると決めたのは婚活パーティーだけで、「出会いを求めること」をやめたわけではなかった。ただ、「設定された場所で、設定された時間に、設定されたフォーマットで会う」ことに、疲れてしまったのだ。</p>
+
+    <div class="callout">
+      <p>婚活パーティーで私が学んだのは「どんな人と出会えるか」ではなく「自分がどんな人に惹かれるか」だった。37回のデータが、その答えをくれた。</p>
+    </div>
+
+    <h2>最終的に選んだ「出会い方」</h2>
+    <p>婚活をやめた半年後、今のパートナーと出会った。共通の趣味のコミュニティだった。月に一度、好きな本について話し合う小さな読書会。そこに3ヶ月通ううちに、気づいたら話す時間が増えていた。</p>
+    <p>「好き」という気持ちに気づいたのは、出会って4ヶ月後だった。婚活パーティーのときのような「今日中に関係を進めなければ」という焦りが、まったくなかった。ただ、「もっと話したい」と思っていた。</p>
+    <p>婚活で37回かけて学んだことが、ここに生きていた。「フォーマットの場ではなく、共通の何かがある場」で出会う人の方が、自分には合っていた。それだけのことだった。</p>
+
+    <h2>婚活をやっていた自分を、責めない</h2>
+    <p>37回は、遠回りだったかもしれない。でも、あの時間がなければ「自分が何を求めているか」を知るのに、もっと時間がかかっていたと思う。データは嘘をつかない。37回分の体験が、私の「自分理解」を深めてくれた。その意味で、一つも無駄じゃなかった。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>婚活は手段のひとつに過ぎない。どんな出会い方が「正解」かは、人によって違う。大切なのは「どんな場で、どんな自分でいるときに、心が動くか」を知ること。その問いへの答えは、数を重ねることでしか、見えてこないこともある。37回は、私にとってそういう旅だった。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 03 -->
+<!-- ============================================================ -->
+<article class="article" id="article3">
+  <div class="article-header">
+    <div class="article-number">03</div>
+    <h1 class="article-title">48歳・元美魔女志望が「追うのをやめた」日に起きたこと<br><small style="font-size:0.65em; color:var(--text-muted);">手放しで変わった恋愛観</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">手放し・転換</span>
+      <span class="article-chars">約4,900字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    「追うのをやめた」と言うと、悟ったみたいに聞こえるかもしれない。全然違う。ただ、疲れ果てただけだった。限界まで走って、膝をついたその場所で、偶然「追わなくていい」を体験した。それが始まりだった。
+  </div>
+
+  <div class="article-body">
+    <h2>私は「追う側」だった</h2>
+    <p>40代前半の私は、恋愛において常に「追う側」だった。連絡をするのも、デートを提案するのも、関係を前に進めようとするのも、ほぼ私からだった。</p>
+    <p>「この人を逃したくない」「私がしっかりしなければ」——そういう焦りが常にあった。相手が少し距離を置くと、「何かしたかな」と考え、LINEを送り、言い訳を考えた。今思えば、それは恋愛ではなく「追いかけっこ」だった。しかも私だけが走っていた。</p>
+    <p>美魔女を目指していたのも、同じ動機だったと思う。「きれいでいれば、逃げられない」。外見を磨けば、相手が離れないと信じていた。でも現実は逆だった。磨けば磨くほど、「この人をつなぎとめたい」という焦りは強まった。</p>
+
+    <h2>「追うのをやめた」のは、選択ではなかった</h2>
+    <p>48歳の秋、1年半付き合っていた男性から「少し距離を置きたい」と言われた。いつもの私なら、すぐに「話し合いたい」「何が原因か教えてほしい」と連絡していた。でもあの日は、できなかった。</p>
+    <p>仕事が立て込んでいたこと、母の体調が悪かったこと、自分自身も久しぶりに風邪をひいていたこと——重なって、ただ動けなかった。スマホを見ながら、「連絡しなきゃ」と思いながら、そのまま眠ってしまった。</p>
+    <p>翌朝、起きたら彼からLINEが来ていた。「昨日、何も言わずにごめん。会って話したい」。</p>
+
+    <div class="memo-block">
+      <span class="memo-label">あの夜の記録</span>
+      「追わなかったのは、戦略じゃなかった。ただ、追う力が残っていなかっただけだ。でも結果として、追わなかった方が、うまくいった。それが怖くて、少し笑えた。」
+    </div>
+
+    <h2>「追わない」でいると、見えてくるもの</h2>
+    <p>あの体験から、私は少しずつ「追う量」を意図的に減らすようにした。最初は怖かった。「追わなかったら、消えてしまうのではないか」という恐怖が常にあった。</p>
+    <p>でも試してみると、意外なことが起きた。追わなくなると、相手がどれだけ「来てくれるか」が見える。来てくれる人は、来てくれた。来なかった人は、追っていても結局来なかっただろうと、今では思う。</p>
+    <p>「追う側」でいる間は、相手の「本当の気持ち」が見えなかった。私が空白を埋め続けていたから。追うのをやめて初めて、空白に何が入るかが見えた。</p>
+
+    <h2>外見磨きへの向き合い方も変わった</h2>
+    <p>追うのをやめてから、美容への向き合い方が変わった。「逃げられないように」という動機がなくなったから、「自分が気持ちいいから」という動機だけが残った。スキンケアが「義務」から「楽しみ」に変わった。ジムも「追いかけられる体になるため」ではなく「自分が動いていると気持ちいいから」に変わった。</p>
+    <p>すると不思議なことに、磨いている自分が「余裕のある人」に変わっていった。同じことをしているのに、動機が変わると、相手に与える印象も変わる。焦りから行動している人と、余裕から行動している人は、同じ行動でも違って見える。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>「追うのをやめる」は、諦めることではない。自分を中心に置き直すことだ。相手を追いかけることに使っていたエネルギーを、自分に返したとき、何かが変わり始める。私の場合、それは疲れ果てた夜に、偶然起きた。でもあなたには、意図的に起こせる。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 04 -->
+<!-- ============================================================ -->
+<article class="article" id="article4">
+  <div class="article-header">
+    <div class="article-number">04</div>
+    <h1 class="article-title">再婚3年で別れた私が「次こそ」に向けてやり直していること<br><small style="font-size:0.65em; color:var(--text-muted);">失敗を財産にする方法</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">再婚・失敗と再起</span>
+      <span class="article-chars">約4,900字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    「再婚してまた離婚」という言葉を、自分に向けて使う日が来るとは思っていなかった。一度失敗したから、今度こそうまくやれると思っていた。でも現実は違った。そして今、私は「なぜまた失敗したのか」を、正面から考えている。
+  </div>
+
+  <div class="article-body">
+    <h2>再婚は「今度こそ」という確信とともに始まった</h2>
+    <p>最初の結婚は27歳で、35歳で離婚した。理由は価値観の違いと、積み重なったすれ違い。離婚は辛かったが、「これで自分らしく生きられる」という解放感もあった。</p>
+    <p>再婚したのは41歳。相手は3歳年上の、穏やかで誠実な人だった。最初の夫とは正反対のタイプで、それが「今度こそ」という確信を与えてくれた。ところが3年後、また別れた。理由は全然違うのに、感じた孤独は同じだった。</p>
+
+    <h2>「タイプを変えた」だけでは意味がなかった</h2>
+    <p>2度目の離婚の後、私がいちばん最初に向き合ったのはこの問いだった。「なぜ、今度こそと思って選んだのに、また同じ結果になったのか」。</p>
+    <p>相手は違った。でも、私は変わっていなかった。</p>
+    <p>具体的に言えば、私は「不満を言えない人」のままだった。最初の結婚でも、再婚でも、小さな不満を言えずに溜め込み、ある日爆発するか、完全に冷めるかのどちらかだった。「言えない」ではなく、「言ってはいけない」と思っていた。「言ったら嫌われる」「こんなことで文句を言うのは大人じゃない」と。</p>
+
+    <div class="callout">
+      <p>タイプを変えても、自分のコミュニケーションのパターンが変わらなければ、同じ結果が生まれる。相手が違っても、自分が同じなら、関係のパターンは変わらない。</p>
+    </div>
+
+    <h2>「次こそ」に向けてやり直していること</h2>
+    <p>再婚に失敗してから2年が経った今、私がやっていることを正直に書く。</p>
+
+    <h3>① 「不満を言う練習」を日常から始めた</h3>
+    <p>いきなり恋愛で練習するのは難しいから、まず日常から始めた。レストランで頼んでいないものが来たとき、きちんと「これは頼んでいません」と言う。友人との約束が変更されたとき、「少し残念だけど、またね」と正直に伝える。小さなことから、「自分の気持ちを言葉にする」を積み重ねている。</p>
+
+    <h3>② 過去の2つの結婚を「比較」してパターンを見つけた</h3>
+    <p>感情的に振り返るのではなく、できる限り客観的に「どの場面で何を感じたか」をノートに書き出した。すると、共通するパターンが見えてきた。「相手が機嫌が悪いとき、私は自分を責めた」「相手の都合に自分を合わせることが、愛情表現だと思っていた」。これは、相手とは無関係な「私の癖」だった。</p>
+
+    <h3>③ 「正解の恋愛」を手放した</h3>
+    <p>2度の結婚と離婚を経て、「こうあるべき」という理想の形を捨てることにした。再婚＝成功ではない。別れ＝失敗ではない。「今の自分が必要とする関係を、正直に選ぶ」こと。それだけを基準にしようと決めた。</p>
+
+    <h2>「また失敗したらどうしよう」という恐怖との付き合い方</h2>
+    <p>正直に言えば、今も怖い。また誰かと深く関わって、また傷つくことを考えると、踏み出せない瞬間がある。でも最近、考え方を変えた。「失敗しないこと」を目標にするのではなく、「失敗したとしても、またやり直せる自分でいること」を目標にする。2度の結婚と離婚を経て、私はまだここにいる。それ自体が、証明だと思っている。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>失敗は財産だと言いたいが、すぐにそうは思えない。でも時間が経つと、失敗の中にしか得られなかった何かが、確かにある。「次こそ」は、相手を変えることではなく、自分を知ることから始まる。私は今、ようやくそのスタートラインに立てた気がしている。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 05 -->
+<!-- ============================================================ -->
+<article class="article" id="article5">
+  <div class="article-header">
+    <div class="article-number">05</div>
+    <h1 class="article-title">イケオジを名乗って3年｜「中身が伴っていなかった」と気づいた夜の話<br><small style="font-size:0.65em; color:var(--text-muted);">外見と内面のギャップに気づいたとき</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">イケオジの本音</span>
+      <span class="article-chars">約4,800字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    グレーヘアを整え、体を絞り、服のセンスに投資した。「イケオジ」という言葉が世に出たとき、「これは自分のことだ」と思えるようになっていた。でもある夜、10歳年下の女性に言われた一言が、すべてを崩した。「あなたって、かっこいいのに、なんか……薄い気がする」。
+  </div>
+
+  <div class="article-body">
+    <h2>「イケオジ」を目指し始めたきっかけ</h2>
+    <p>47歳のとき、鏡を見て「このままじゃいかん」と思った。離婚後、仕事に没頭していた数年間で、気づけば腹が出ていた。服は10年前と変わっていない。髪型は適当だった。「男は中身だ」と言い訳しながら、外見のメンテナンスを完全に怠っていた。</p>
+    <p>そこから始めた。パーソナルトレーニング、服の断捨離とセレクトショップでのコーディネート相談、髪型のリニューアル。3年間、それなりに本気でやった。確かに変わった。街で声をかけられることが増えた。マッチングアプリでのマッチ率も上がった。</p>
+    <p>「イケオジ」の外見を手に入れた、と思っていた。</p>
+
+    <h2>「薄い」と言われた夜</h2>
+    <p>その言葉を言った彼女は、デートを3回した相手だった。会話は弾んでいたし、お互い気に入っていると思っていた。4回目のデートの帰り道、少し酔った彼女が言った。「あなたって、かっこいいのに、なんか……薄い気がする。何考えてるのかわからないっていうか」。</p>
+    <p>その場では笑ってごまかした。でも家に帰ってから、風呂の中でずっと考えた。「薄い」とは、何が薄いのか。</p>
+
+    <div class="memo-block">
+      <span class="memo-label">その夜の自問</span>
+      「外見は変えた。でも、会話の中で自分の弱さを見せたことがあるか？本音を話したことがあるか？この人を好きだと、ちゃんと伝えたことがあるか？——全部、なかった。」
+    </div>
+
+    <h2>「イケオジ」の外見の下にあったもの</h2>
+    <p>振り返ると、外見を磨いている間、私は「かっこいい自分を演じること」に夢中になっていた。弱さを見せない。感情的にならない。「余裕のある大人」として振る舞う。</p>
+    <p>それが「イケオジ」だと思っていた。でもそれは、距離の取り方を洗練させただけで、深さとは無関係だった。</p>
+    <p>外見が整うほど、「整った自分を崩さなければ」という意識が強まっていた。傷つくことへの恐怖が、余裕という仮面をかぶっていた。</p>
+
+    <h2>「中身」を伴わせるために始めたこと</h2>
+    <ul class="styled-list">
+      <li><strong style="color:var(--text)">自分の好きなものについて、熱量を持って話す練習</strong>——「かっこよく説明する」ではなく「好きだという気持ちをそのまま伝える」。</li>
+      <li><strong style="color:var(--text)">失敗談を意図的に話すようにした</strong>——完璧に見せることをやめ、「実はこういう失敗があって」という話を意識して入れるようにした。</li>
+      <li><strong style="color:var(--text)">「好き」を早めに伝えるようにした</strong>——「好き」という言葉を出し惜しみしていた。余裕に見せたかったから。でもそれをやめた。</li>
+    </ul>
+
+    <h2>外見と内面、どちらが大事か、という問いへの答え</h2>
+    <p>両方、だ。でも順番がある。外見は「出会いの入り口」を広げる。内面は「関係の深さ」を決める。外見だけを磨いていると、入り口は広くなるが、中に入ってもらえない。「薄い」と言われたのは、そういうことだった。</p>
+    <p>イケオジを名乗ることを、やめたわけではない。でも今は、「かっこよく見せるため」ではなく「自分が心地よくいるため」に整えている。その違いが、会話に、表情に、出るような気がしている。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>外見を磨くことは、スタートだ。ゴールではない。「薄い」と言われたあの夜は、恥ずかしかった。でも今は、あの言葉をくれた彼女に感謝している。あの一言がなければ、私はまだ「外見だけのイケオジ」のまま、誰とも深くつながれずにいたかもしれない。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 06 -->
+<!-- ============================================================ -->
+<article class="article" id="article6">
+  <div class="article-header">
+    <div class="article-number">06</div>
+    <h1 class="article-title">53歳・初めての遠距離恋愛<br><small style="font-size:0.65em; color:var(--text-muted);">大人だから乗り越えられたことと、大人だから辛かったこと</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">遠距離・大人の恋愛</span>
+      <span class="article-chars">約4,900字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    53歳で初めて遠距離恋愛をした。東京と福岡、新幹線で約5時間の距離。「遠距離は若いうちにするもの」と思っていたが、実際やってみると、若い頃にはできなかった形でできることが、いくつもあった。そして、若い頃だったらもっと簡単だったかもしれないことも、あった。
+  </div>
+
+  <div class="article-body">
+    <h2>出会いは、研修の帰りの新幹線だった</h2>
+    <p>仕事の研修で福岡に行った帰り道、グリーン車で隣に座った人が彼だった。最初に話しかけてきたのは彼からで、「その本、面白いですか」と聞いてきた。手に持っていた文庫本を見ていたらしい。</p>
+    <p>東京駅までの約5時間、気づけばずっと話していた。年齢を聞くと、56歳だった。「こんなに話が合う人がいるんだ」という驚きがあった。連絡先を交換して別れた。LINEが来たのは翌日だった。</p>
+
+    <h2>「大人だから乗り越えられた」こと</h2>
+    <p>遠距離恋愛の難しさは「会えない時間」だ。でも53歳の私には、「一人でいること」への耐性がある程度あった。</p>
+    <p>20代の遠距離恋愛は、「会えない＝不安」に直結しやすい。でも53歳になると、一人の時間の使い方を知っている。仕事、趣味、友人との時間。「彼がいない間、自分の時間を豊かに過ごす」ことが、それほど難しくなかった。</p>
+    <p>お互いの生活スタイルを尊重することも、大人同士だからできた。「毎日連絡しなければ」というプレッシャーがなく、「連絡したいときにする」というスタンスを自然に取れた。これが関係を長持ちさせた大きな要因だったと思う。</p>
+
+    <h2>「大人だから辛かった」こと</h2>
+    <p>一方で、大人だからこそ難しいことも確かにあった。</p>
+    <p>まず、「会える日の設定」が難しかった。お互い仕事の責任が重く、週末を自由に使えない週が続くことがあった。若い頃なら「じゃあ次の週末にしよう」で済むが、50代の仕事事情では「次の週末」が2ヶ月先になることもある。物理的な距離より、スケジュールの距離の方が辛かった。</p>
+    <p>それから、「将来の見通し」の問題。遠距離は、いつかどちらかが動くか、それとも関係を変えるかの選択を迫られる。53歳と56歳で「片方が引っ越す」という決断は、キャリアや家族など複雑な要素が絡んで、簡単ではない。「ずっとこのままでいい」とも言えず、「すぐに結論を出せ」とも言えない宙ぶらりんが、想像以上にしんどかった。</p>
+
+    <div class="callout">
+      <p>大人の遠距離恋愛の難しさは「気持ちの管理」ではなく「生活と人生の設計」にある。気持ちは揺れない。揺れるのは、現実だ。</p>
+    </div>
+
+    <h2>遠距離を続けて1年半、今の状態</h2>
+    <p>今も続いている。月に1〜2回、どちらかが会いに行く。毎回、久しぶりに会う喜びがある。近くにいたら感じられなかったかもしれない「会えるありがたさ」を、毎回新鮮に感じる。これは遠距離の良さだと思っている。</p>
+    <p>将来については、まだ答えが出ていない。でも、「答えを出さなければならない焦り」は、以前より薄れた。今の関係が豊かであることが、今はいちばん大切だと思っているからだ。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>遠距離恋愛に「年齢制限」はない。ただ、年齢によって「難しい部分」と「むしろ楽になる部分」は変わる。53歳で初めての遠距離恋愛は、思っていたより豊かで、思っていたより複雑だった。その両方が、今の私には大切な体験だ。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 07 -->
+<!-- ============================================================ -->
+<article class="article" id="article7">
+  <div class="article-header">
+    <div class="article-number">07</div>
+    <h1 class="article-title">「子どもに反対された恋愛」を選んだ46歳の私が、今思うこと<br><small style="font-size:0.65em; color:var(--text-muted);">親の恋愛と子の感情の間で</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">親の恋愛・子との葛藤</span>
+      <span class="article-chars">約4,900字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    「お母さんが恋愛するなんて、嫌だ」と言ったのは、当時19歳だった娘だった。その言葉は、予想していた形ではなかったけれど、予想していなかった衝撃でもなかった。どこかで、来るとわかっていた。それでも私は、続けることを選んだ。
+  </div>
+
+  <div class="article-body">
+    <h2>離婚から5年が経っていた</h2>
+    <p>離婚したのは41歳。娘は当時14歳で、二人での生活が始まった。最初の2年は、仕事と子育てで手一杯だった。正直、恋愛を考える余裕もなかった。</p>
+    <p>娘が高校を卒業する頃から、少しずつ自分の時間が戻ってきた。友人に誘われて参加したコミュニティで、彼と知り合ったのはその頃だ。</p>
+    <p>2歳年上の、穏やかな人だった。離婚経験があり、子どもはいない。半年ほど友人として過ごしてから、自然な流れで付き合い始めた。</p>
+
+    <h2>娘に伝えた夜</h2>
+    <p>「お母さんが恋愛するなんて、嫌だ」という言葉の前に、娘は長い沈黙があった。私がパートナーのことを話し、「付き合っている人がいる」と伝えた夜のことだ。</p>
+    <p>「その人、どんな人なの」ではなく、「嫌だ」が最初の言葉だった。娘の感情を、責める気にはなれなかった。離婚してからずっと、娘と二人で生きてきた。娘にとって「お母さんの恋愛」は、「その二人の世界に、誰かが入ってくること」だったのだと思う。</p>
+
+    <div class="memo-block">
+      <span class="memo-label">娘への手紙（送らなかった）</span>
+      「あなたを傷つけたくない。でも、私は私の人生を生きてもいいと思っている。あなたを大切にすることと、私が誰かを好きになることは、矛盾しない。いつかわかってほしい。でも急かすつもりはない。」
+    </div>
+
+    <h2>「続けること」を選んだ理由</h2>
+    <p>娘の反対を受けて、関係を終わらせることも考えた。でも考えた末に、続けることを選んだ。理由はいくつかある。</p>
+    <p>一つは、「子どもに恋愛を禁じられる理由はない」という、シンプルな判断だ。娘を大切にする気持ちは本物だが、娘の感情が私の人生の全権を持つわけではない。</p>
+    <p>もう一つは、「娘のためを思って諦める姿を見せることが、本当に娘のためになるか」という問いだ。「人のために自分を犠牲にする」という生き方を、私は娘に見せたくなかった。</p>
+
+    <h2>今、娘とパートナーの関係は</h2>
+    <p>付き合って2年が経った頃から、娘は少しずつ彼を「認識する」ようになった。直接会ったのは3回目のとき。最初はぎこちなかったが、彼が娘に対して「お母さんの娘」として特別扱いせず、自然に接してくれたことが効いたと思う。</p>
+    <p>今は「完全に仲良し」とは言えないが、娘も彼の存在を「お母さんの大切な人」として受け入れてくれている。時間がかかったが、急かさなかったことが良かったと思っている。</p>
+
+    <h2>「親の恋愛」に反対する子への伝言</h2>
+    <p>親が恋愛することへの子どもの抵抗感は、否定されるべき感情ではない。それは「親が変わることへの不安」であり、「自分の居場所が変わることへの恐怖」だ。その感情は、ちゃんと受け取る必要がある。でも、受け取ることと、従うことは違う。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>「子どもに反対された恋愛」を選んだことを、後悔していない。娘との関係も、パートナーとの関係も、今も続いている。あの夜の選択は、「私は私の人生を生きる」という、自分自身への宣言でもあった。それが今の私の土台になっている。</p>
+  </div>
+</article>
+
+<div class="article-sep"><span>✦</span></div>
+
+<!-- ============================================================ -->
+<!-- ARTICLE 08 -->
+<!-- ============================================================ -->
+<article class="article" id="article8">
+  <div class="article-header">
+    <div class="article-number">08</div>
+    <h1 class="article-title">元夫が再婚した日に気づいたこと<br><small style="font-size:0.65em; color:var(--text-muted);">嫉妬じゃなかった、あれは自分への問いだった</small></h1>
+    <div class="article-meta">
+      <span class="article-tag">離婚後・自己発見</span>
+      <span class="article-chars">約4,800字</span>
+    </div>
+  </div>
+
+  <div class="article-lead">
+    元夫が再婚したことを知ったのは、共通の友人からのLINEだった。「先日再婚したって聞いたよ。知ってた？」——既読をつけた後、スマホを置いてしばらく天井を見ていた。嫉妬だと思っていた。でも違った。あれは、自分への問いだった。
+  </div>
+
+  <div class="article-body">
+    <h2>離婚から4年が経っていた</h2>
+    <p>元夫と別れたのは43歳のとき。理由は、すれ違いの蓄積。どちらが悪いとも言えない、静かな終わりだった。離婚は穏やかに進んで、今も連絡を取る機会はほとんどないが、争いはない。</p>
+    <p>「未練はない」と思っていた。実際、離婚後に誰かを好きになったこともある。元夫のことを考えることも、ほとんどなくなっていた。</p>
+    <p>だから、「再婚した」という情報を受け取ったとき、自分がこんなに揺れるとは思っていなかった。</p>
+
+    <h2>「嫉妬」の正体を分解してみた</h2>
+    <p>その夜、自分が感じていることを丁寧に言語化してみた。「嫉妬」という言葉で片付けようとしたが、それだけではなかった。</p>
+    <ul class="styled-list">
+      <li><strong style="color:var(--text)">「悔しい」——</strong>なぜ？彼を取られたからではない。「彼が次のステージに進んでいて、私は止まっている気がする」という感覚。</li>
+      <li><strong style="color:var(--text)">「さみしい」——</strong>なぜ？彼が恋しいからではない。「かつて私の隣にいた人が、今は別の誰かの隣にいる」という現実の重さ。</li>
+      <li><strong style="color:var(--text)">「焦り」——</strong>なぜ？47歳になった今、自分は「どこに向かっているのか」という問いが、突然リアルになった感覚。</li>
+    </ul>
+
+    <div class="callout">
+      <p>元夫の再婚が刺激したのは、「彼への感情」ではなく、「自分自身の人生への問い」だった。あの揺れは、未練ではなく、自己点検だった。</p>
+    </div>
+
+    <h2>「私は何を望んでいるのか」という問いと向き合った</h2>
+    <p>あの夜から1週間、私は自分に向き合う時間を作った。「私は今、何に満たされていて、何に満たされていないのか」。正直に書き出してみると、意外なことがわかった。</p>
+    <p>恋愛に関しては、「誰かと深い関係を持ちたい」という気持ちは確かにあった。でもそれより強かったのは、「今の自分の生き方に、確信を持ちたい」という欲求だった。パートナーがいるかどうかより、「自分が自分の人生を肯定できているか」の方が、私には重要だったのだ。</p>
+
+    <h2>元夫の再婚は、私への贈り物だった</h2>
+    <p>変な言い方だけれど、今はそう思っている。あの情報がなければ、自分のこの「問い」に気づかなかったかもしれない。</p>
+    <p>47歳の私は今、仕事の方向性を見直し、ずっと後回しにしていた趣味を再開し、「自分の人生を自分が選んでいる」という感覚を取り戻そうとしている。恋愛は、その先に来るものだと思っている。</p>
+    <p>元夫がどんな人と再婚したかは知らない。幸せでいてほしいと思う。本当に。なぜなら、彼が幸せでいることと、私が幸せでいることは、まったく別の話だから。</p>
+  </div>
+
+  <div class="article-conclusion">
+    <div class="label">Closing</div>
+    <p>元パートナーの再婚に揺れたとき、それを「未練」と決めつけなくていい。それは「自分への問い」かもしれない。「私は今どこにいて、どこに向かおうとしているのか」——その問いを、正直に受け取ったとき、揺れは地図になる。私はあの夜から、少しだけ自分の地図が見えるようになった。</p>
+  </div>
+</article>
+
+<div class="section-divider" style="margin-top:80px;"></div>
+<footer class="footer-cta">
+  <div class="cta-label">Community</div>
+  <h3>大人の恋愛のリアルを、一緒に語りませんか</h3>
+  <p>やっぴー（@8p_thankyou）が運営する限定コミュニティでは<br>このような当事者目線のコンテンツを定期配信しています。</p>
+  <a href="https://x.com/8p_thankyou" class="cta-btn">▶ @8p_thankyou をフォロー</a>
+</footer>
+
+</body>
+</html>
